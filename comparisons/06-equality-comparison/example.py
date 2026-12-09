@@ -1,6 +1,6 @@
 # comparing basic data types
 
-# how do you do a simple equality check?
+# how do you do a simple equality check on some basic data types e.g. numbers?
 
 # is there anyway to do "loose" equality like in JavaScript?
 
